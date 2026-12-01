@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="default_margin">16dp</dimen>
+    <dimen name="heart_dimens">32dp</dimen>
+    <dimen name="gear_dimens">48dp</dimen>
+    <dimen name="arrows_dimens">72dp</dimen>
+    <dimen name="buttons_horizontal_margin">50dp</dimen>
+    <dimen name="buttons_bottom_margin">72dp</dimen>
+</resources>

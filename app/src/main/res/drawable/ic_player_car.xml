@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="38dp" android:height="64dp"
+    android:viewportWidth="72" android:viewportHeight="128">
+    <path android:fillColor="#0E1724" android:pathData="M11,22 Q11,8 25,5 Q36,2 47,5 Q61,8 61,22 L62,105 Q62,119 49,122 Q36,125 23,122 Q10,119 10,105 Z" />
+    <path android:fillColor="#862D29" android:pathData="M10,27 Q10,9 24,5 Q36,1 48,5 Q62,9 62,27 L60,106 Q60,117 49,120 Q36,123 23,120 Q12,117 12,106 Z" />
+    <path android:fillColor="#EF573A" android:pathData="M13,28 Q13,11 25,7 Q36,3 47,7 Q59,11 59,28 L57,101 Q57,114 49,116 Q36,120 23,116 Q15,114 15,101 Z" />
+    <path android:fillColor="#FF7950" android:pathData="M16,25 Q18,10 26,9 L23,33 L19,40 Z M56,25 Q54,10 46,9 L49,33 L53,40 Z" />
+    <path android:fillColor="#F9E8BD" android:pathData="M32,6 L35,6 L35,33 L32,33 Z M37,6 L40,6 L40,33 L37,33 Z M32,98 H35 V117 H32 Z M37,98 H40 V117 H37 Z" />
+    <path android:fillColor="#752C2D" android:pathData="M13,52 L19,60 L19,83 L15,94 Z M59,52 L53,60 L53,83 L57,94 Z" />
+    <path android:fillColor="#142C3B" android:pathData="M17,39 Q36,27 55,39 L49,57 Q36,51 23,57 Z M22,82 Q36,87 50,82 L55,98 Q36,106 17,98 Z" />
+    <path android:fillColor="#66B5C6" android:pathData="M19,40 Q35,31 52,39 Q37,34 23,49 Z M21,95 L24,86 Q36,90 46,87 Q33,93 21,95 Z" />
+    <path android:fillColor="#FF7048" android:pathData="M24,60 Q36,55 48,60 L49,79 Q36,84 23,79 Z" />
+    <path android:fillColor="#F9E8BD" android:pathData="M32,58 L35,57.5 V81.5 L32,81 Z M37,57.5 L40,58 V81 L37,81.5 Z" />
+    <path android:fillColor="#FFF2BC" android:pathData="M14,23 Q15,15 22,13 L21,18 L15,25 Z M58,23 Q57,15 50,13 L51,18 L57,25 Z" />
+    <path android:fillColor="#1A2731" android:pathData="M11,106 Q36,111 61,106 L61,112 Q36,117 11,112 Z" />
+    <path android:fillColor="#FFAA73" android:pathData="M15,114 L24,116 L24,118 L16,116 Z M57,114 L48,116 L48,118 L56,116 Z" />
+    <path android:fillColor="#EF573A" android:pathData="M14,49 L8,46 Q5,46 6,50 L14,54 Z M58,49 L64,46 Q67,46 66,50 L58,54 Z" />
+</vector>
